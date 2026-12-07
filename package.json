@@ -1,0 +1,16 @@
+{
+  "name": "india-csr-135-calculator",
+  "version": "1.0.0",
+  "description": "Checks whether a company in India must spend on CSR under section 135 of the Companies Act, 2013, and calculates the minimum 2% amount.",
+  "type": "module",
+  "main": "src/csr135.js",
+  "exports": "./src/csr135.js",
+  "files": ["src", "README.md", "LICENSE"],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": ["csr", "india", "companies-act", "section-135", "nonprofit", "digital-public-good"],
+  "author": "Trustngo Projects and Innovations",
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
